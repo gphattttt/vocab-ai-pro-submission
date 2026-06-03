@@ -1,0 +1,25 @@
+# Environments
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and Data
+*.log
+logs/
+uploads/
+html/uploads/
+python_api/data/
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db

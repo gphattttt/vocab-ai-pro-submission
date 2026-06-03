@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocab AI Pro</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --border: #e2e8f0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: white;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-hover);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--border);
+            color: var(--dark);
+            background: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gray);
+        }
+
+        /* Content Sections */
+        section {
+            padding: 60px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* Image Placeholders */
+        .img-placeholder {
+            width: 100%;
+            height: 250px;
+            background: #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            color: var(--gray);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Architecture Text */
+        pre {
+            background: var(--dark);
+            color: #10b981;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--dark);
+            color: white;
+            margin-top: 40px;
+        }
+
+        .footer-note {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Vocab AI Pro</h1>
+            <p class="subtitle">An AI-assisted English learning platform built specifically for Vietnamese students.</p>
+            <div class="button-group">
+                <a href="#" class="btn btn-primary">Watch Live Demo</a>
+                <a href="../README.md" class="btn btn-outline">View GitHub Repo</a>
+                <a href="#" class="btn btn-outline">Read DEV.to Post</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="before-after">
+            <div class="section-header">
+                <h2>The Transformation</h2>
+            </div>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Before (Fragmented Tools)</h3>
+                    <p>Started as an isolated vocabulary extraction tool. Users could look up complex words, but there was no system to help them retain or practice what they learned. It was useful, but lacked a learning loop.</p>
+                </div>
+                <div class="card">
+                    <h3>After (Connected Platform)</h3>
+                    <p>Evolved into a complete learning ecosystem. Users now discover words, practice via generated quizzes, take placement tests, receive RAG-backed IELTS feedback, and get weekly AI-driven performance reviews.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="section-header">
+                <h2>Key Features</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Adaptive Quizzes</h3>
+                    <p>Context-aware flashcards and multiple-choice questions generated from a MySQL question bank, falling back to AI generation when necessary.</p>
+                </div>
+                <div class="card">
+                    <h3>IELTS RAG Feedback</h3>
+                    <p>Advanced Multi-pass AI evaluation. The system uses vector search (Qdrant) to compare user essays against anchor essays for highly accurate feedback.</p>
+                </div>
+                <div class="card">
+                    <h3>Weekly AI Reviews</h3>
+                    <p>Automated tracking that analyzes a user's entire week of study to provide actionable, personalized learning recommendations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture">
+            <div class="section-header">
+                <h2>Architecture Overview</h2>
+                <p style="margin-bottom: 20px; color: var(--gray);">Strict separation between PHP (UI/Security) and Python (AI Logic)</p>
+            </div>
+            <pre>
+[ Browser ] 
+     │
+[ Nginx VPS ] 
+     │
+[ PHP + PHP-FPM ] ─► (Auth, Sessions, CSRF, MySQL Proxy)
+     │
+[ Python Flask ] ─► (Core AI Microservices)
+     │
+     ├─► Google GenAI (Embeddings)
+     ├─► Qdrant (Vector DB for IELTS)
+     └─► OpenRouter (Gemini/GPT Core Logic)</pre>
+        </section>
+
+        <section id="tech-stack">
+            <div class="section-header">
+                <h2>Tech Stack</h2>
+            </div>
+            <div class="card" style="text-align: center;">
+                <p><strong>Frontend:</strong> HTML, CSS, Vanilla JS, PHP 8</p>
+                <p><strong>Backend:</strong> Python (Flask Microservices), Nginx, PHP-FPM</p>
+                <p><strong>Database:</strong> MySQL (Relational), Qdrant (Vector)</p>
+                <p><strong>AI Infrastructure:</strong> OpenRouter API, Google Generative AI</p>
+            </div>
+        </section>
+
+        <section id="screenshots">
+            <div class="section-header">
+                <h2>Platform Preview</h2>
+            </div>
+            <div class="grid-3">
+                <div>
+                    <div class="img-placeholder">[Screenshot Placeholder: Dashboard]</div>
+                </div>
+                <div>
+                    <div class="img-placeholder">[Screenshot Placeholder: IELTS Review]</div>
+                </div>
+                <div>
+                    <div class="img-placeholder">[Screenshot Placeholder: Weekly Plan]</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Vocab AI Pro</strong> - GitHub Finish-Up-A-Thon Submission</p>
+            <p class="footer-note">Note: This is a Vietnamese-first product. English walkthroughs are provided in the demo video and DEV.to submission for review purposes. The production source code remains private.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
