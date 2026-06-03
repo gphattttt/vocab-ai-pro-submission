@@ -22,7 +22,7 @@ Vocab AI Pro is a comprehensive, Vietnamese-first English learning platform. Mov
 *   **Adaptive Quizzes & Flashcards:** Automatically generate context-aware quizzes to reinforce vocabulary.
 *   **Placement Tests:** Dynamic test generation to assess and evaluate user proficiency.
 *   **IELTS Writing Task 2 Feedback:** Advanced RAG (Retrieval-Augmented Generation) and multi-pass AI evaluation pipeline providing detailed, actionable feedback.
-*   **Weekly AI Review:** Automated weekly performance tracking and personalized study recommendations.
+*   **Weekly AI Review:** A weekly learning insight feature that currently uses placement test results to suggest what learners should focus on next.
 *   **Comprehensive Admin Panel:** Manage question banks, study materials, and ingestion of sample essays.
 
 ## Tech Stack
