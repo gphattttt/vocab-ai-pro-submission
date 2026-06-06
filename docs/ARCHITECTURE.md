@@ -64,6 +64,7 @@ Evaluating IELTS essays requires more than a simple prompt. We use a multi-pass 
 3. **Vector Search:** Qdrant is queried to find similar anchor essays (high and low scoring) to act as references.
 4. **Multi-Pass Evaluation:** The OpenRouter AI evaluates the essay across multiple rubrics (Task Response, Coherence, Lexical Resource, Grammar) in separate passes to ensure high accuracy.
 5. **Vietnamese Feedback:** The final technical evaluation is translated and formatted into easy-to-understand Vietnamese feedback for the student.
+6. **Inline Highlights:** The PHP frontend renders the annotated essay with color-coded `<span>` elements — red for errors, amber for improvements. Desktop shows a CSS hover tooltip; mobile uses a JS-driven floating popup that repositions itself to stay within the viewport.
 
 ## Clean Directory Structure (Reference)
 

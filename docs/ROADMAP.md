@@ -8,7 +8,6 @@ While the Finish-Up-A-Thon allowed us to connect our fragmented tools into a uni
 
 ## 2. Feature Enhancements
 *   **Advanced Study Material Recommendations:** Improve the AI's ability to recommend highly specific articles and reading materials based on the exact vocabulary a user struggled with in their weekly review.
-*   **Improved IELTS Feedback Formatting:** Enhance the UI rendering of the RAG pipeline output, perhaps adding inline highlighting for grammar corrections directly on the submitted essay text.
 *   **Admin Dashboard Upgrades:** Add better analytics and visualization tools within the admin panel to track overall user engagement and question bank coverage.
 
 ## 3. DevOps & Observability

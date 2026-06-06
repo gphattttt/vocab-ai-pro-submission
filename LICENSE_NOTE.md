@@ -1,6 +1,7 @@
 # License Note
 
-The production source code for Vocab AI Pro remains strictly private to protect proprietary AI implementations, prompt engineering, and user data. 
+The production source code remains private to protect the AI pipeline 
+design and user data.
 
 This public repository is a cleaned submission and presentation repository created specifically for the GitHub Finish-Up-A-Thon Challenge. It contains documentation, architecture designs, and selected sanitized examples.
 

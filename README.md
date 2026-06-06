@@ -12,16 +12,15 @@ Vocab AI Pro is a comprehensive, Vietnamese-first English learning platform. Mov
 
 ## Links & Demo
 
-*   [Live Demo Video](#) *(Placeholder)*
-*   [DEV.to Submission Post](#) *(Placeholder)*
-*   [Landing Page Preview](landing/index.html)
+*   [Live Demo Video]() 
+*   [Live Page Preview](study4ever.site)
 
 ## Key Features
 
 *   **Smart Vocabulary Learning:** Extract and analyze English vocabulary from any text or essay.
 *   **Adaptive Quizzes & Flashcards:** Automatically generate context-aware quizzes to reinforce vocabulary.
 *   **Placement Tests:** Dynamic test generation to assess and evaluate user proficiency.
-*   **IELTS Writing Task 2 Feedback:** Advanced RAG (Retrieval-Augmented Generation) and multi-pass AI evaluation pipeline providing detailed, actionable feedback.
+*   **IELTS Writing Task 2 Feedback:** Advanced RAG (Retrieval-Augmented Generation) and multi-pass AI evaluation pipeline providing detailed, actionable feedback. Errors and improvement suggestions are rendered as **inline color-coded highlights** directly on the submitted essay — hover to read the explanation on desktop, tap for a smart-positioned floating popup on mobile.
 *   **Weekly AI Review:** A weekly learning insight feature that currently uses placement test results to suggest what learners should focus on next.
 *   **Comprehensive Admin Panel:** Manage question banks, study materials, and ingestion of sample essays.
 
@@ -50,14 +49,6 @@ To prevent abuse, the production platform enforces strict rate limits per user:
 ## Before and After
 
 Vocab AI Pro started as a simple, fragmented vocabulary lookup tool. Thanks to the Finish-Up-A-Thon, it has evolved into a complete, end-to-end learning loop. See the [Before & After Story](docs/BEFORE_AFTER.md) for the full journey.
-
-## Screenshots
-
-*(Placeholder for platform screenshots)*
-
-![Dashboard](screenshots/.gitkeep)
-![IELTS Evaluation](screenshots/.gitkeep)
-![Weekly Review](screenshots/.gitkeep)
 
 ## Documentation
 

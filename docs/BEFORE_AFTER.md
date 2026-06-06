@@ -25,7 +25,7 @@ Behind the scenes, we built a comprehensive Admin panel to manage question banks
 | :--- | :--- | :--- |
 | **Core Concept** | Isolated vocabulary lookup & extraction. | A complete, connected English learning loop. |
 | **Testing & Practice** | Non-existent. Users read definitions and left. | Auto-generated quizzes, flashcards, and full placement tests based on learned words. |
-| **IELTS Integration** | Basic prompt-based checking. | Advanced RAG Multi-pass pipeline providing highly structured, benchmarked feedback in Vietnamese. |
+| **IELTS Integration** | Basic prompt-based checking. | Advanced RAG Multi-pass pipeline providing highly structured, benchmarked feedback in Vietnamese. Errors and suggestions are rendered as **inline color-coded highlights** on the essay — tooltip on desktop, smart-positioned floating popup on mobile. |
 | **User Retention** | Ephemeral usage. | **Weekly AI Reviews** tracking long-term progress, creating personalized study plans. |
 | **Database & Caching** | Direct, expensive AI API calls for every action. | **Question Bank Fallback**: MySQL database caches questions, falling back to AI generation only when necessary. |
 | **Admin Capabilities** | Manual database editing. | Full admin dashboard for managing question banks, learning materials, and AI ingestion workflows. |
