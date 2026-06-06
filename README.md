@@ -10,11 +10,6 @@
 
 Vocab AI Pro is a comprehensive, Vietnamese-first English learning platform. Moving beyond simple isolated vocabulary tools, it connects the learning journey into a continuous loop: discovering vocabulary, practicing via auto-generated quizzes, taking placement tests, receiving detailed IELTS writing feedback, and getting weekly AI-driven performance reviews.
 
-## Links & Demo
-
-*   [Live Demo Video]() 
-*   [Live Page Preview](study4ever.site)
-
 ## Key Features
 
 *   **Smart Vocabulary Learning:** Extract and analyze English vocabulary from any text or essay.
